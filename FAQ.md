@@ -22,4 +22,4 @@ Once the installation is completed, there would be two new items in the Joomla i
 
 The more general config items (those that cannot fit in any of the component menus) can be found by going to System -> Global Configuration -> JHackGuard (from the list on the left). You should end in a page similar to the one shown here
 
-![Global Configuration](https://drive.google.com/file/d/0B69bqLAP34exVEtDV0FRQmtIQmc/view)
+![General Configuration](https://drive.google.com/file/d/0B69bqLAP34exVEtDV0FRQmtIQmc/view)
