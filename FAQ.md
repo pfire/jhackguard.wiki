@@ -10,25 +10,25 @@
 
 # Installation
 
-The easiest way to install, both the component and the plugin, is by going to **Extensions** -> **Manage** -> **Install From URL** -> <https://github.com/pfire/jhackguard/raw/master/pkg_jhackguard.zip>. The github.com link will always contain the very latest stable version of both items bundled in one zip package file. 
+The easiest way to install, both the component and the plugin, is by going to **Extensions** -> **Manage** -> **Install From URL** -> <https://github.com/pfire/jhackguard/raw/master/pkg_jhackguard.zip>. This github.com link will always point to the very latest stable version of both items, bundled in one zip package file. 
 
 Alternatively, if you have the file downloaded locally, you can also use the '**Upload Package File**' tab at the installation page. 
 
-The actual installation is the standard extension installation for Joomla. There are no custom or additional steps required.
+The actual procedure is the standard one for Joomla extensions installation. There are no custom or additional steps required, whatsoever.
 
 # General Configuration
 
 Once the installation is completed, there would be two new items in the Joomla installation: a component and a plugin, called com_jHackGuard and plg_jhackguard respectively. All the configurable and editable options are located in the component, while the plugin page is completely empty.
 
-The more general config items (those that cannot fit in any of the component menus) can be found by going to System -> Global Configuration -> JHackGuard (from the list on the left). You should end in a page similar to the one shown here
+The more general config items (those that cannot fit in any of the component menus) can be found by going to System -> Global Configuration -> JHackGuard (from the list on the left). You should end in a page similar to the one shown here:
 
 ![General Configuration](http://siteground182.com/~valtest4/images/globalconfiguration.png)
 
 Each of the configuration options available on that page are explained below:
 
-**Enable JHackGuard** - This turns On/Off the entire jHackGuard extension. The configuration options would still be available, but the plugin itself will not run and it will take no actions whatsoever.
+**Enable JHackGuard** - This turns On/Off the entire jHackGuard extension. The configuration options would still be available, but the plugin itself will not run and it will take absolutely no actions.
 
-**Log Level** - How verbose the logging system would be. Selecting __None__ will cause the plugin to stop all logging all events, which is not recommended. The __standard__ option is the default one and will log only important items. The __debug__ option should be used only when debugging is required, since it will add a lot of information for each individual visit to the website.
+**Log Level** - How verbose the logging system would be. Selecting __None__ will cause the plugin to stop all logging of events, which is not recommended. The __standard__ option is the default one and will log only important incidents. The __debug__ option should be used only when debugging is needed, since it will add a lot of information for each individual visit to the website.
 
 **Log Rotation** - All logs are saved in a table in the Joomla database. Over time, this table will grow bigger. To avoid any issues with the size of the table, there is an option to remove older entries. Set this option to the number of days you wish to keep log entries for.
 
