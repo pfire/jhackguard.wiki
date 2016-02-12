@@ -80,9 +80,9 @@ The filter maintenance page provides you with the means to control the state (ca
 
 **Rebuild Rules Cache** is used, as the name suggests, to rebuild the currently compiled and cached items. Each individual filter is being executed each time a page is requested, which eventually requires certain time and server resources. In order to optimize the procedure and to reduce both the time and the resource usage of the filters, they need to be pre-compiled. Every time there is a new filter or an existing one has been modified, jHackGuard will remind you that the filters cache will need to be rebuilt.
 
-** Update rules from JHackGuard.com** button is used to synchronize and update the filters with their most recent versions available at (http://www.jhackguard.com). Updating the filters will automatically recompile the filters cache.
+**Update rules from JHackGuard.com** button is used to synchronize and update the filters with their most recent versions available at (http://www.jhackguard.com). Updating the filters will automatically recompile the filters cache.
 
-** Revert to factory defaults** button will delete all your current filters and then do an update from (http://www.jhackguard.com). Doing so will also recompile the filters cache.
+**Revert to factory defaults** button will delete all your current filters and then do an update from (http://www.jhackguard.com). Doing so will also recompile the filters cache.
 
 # Event Logs
 
